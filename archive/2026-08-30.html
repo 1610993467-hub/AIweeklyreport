@@ -1,0 +1,1576 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Weekly Aesthetic Review · 2026.08.24—08.30</title>
+<style>
+:root {{
+    --bg:#f4f1e8;
+    --paper:#fbfaf6;
+    --ink:#111111;
+    --muted:#6d695f;
+    --line:#d3cec2;
+    --card:#f8f6f0;
+    --shadow:0 12px 40px rgba(17,17,17,.06);
+    --radius:22px;
+}}
+* {{ box-sizing:border-box; }}
+html {{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }}
+body {{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,#f6f3ec 0%,#f1ede3 100%);
+}}
+a {{ color:inherit; }}
+.page {{
+    width:min(100%,1560px);
+    margin:0 auto;
+    padding:20px max(18px, env(safe-area-inset-left)) 96px max(18px, env(safe-area-inset-right));
+}}
+.hero {{
+    min-height:100svh;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:28px;
+    align-items:end;
+    padding:12px 0 24px;
+}}
+.kicker {{
+    font-size:11px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:12px;
+}}
+.hero h1 {{
+    margin:0;
+    font-family:Georgia,"Times New Roman","Songti SC",serif;
+    font-size:clamp(66px,10vw,158px);
+    line-height:.82;
+    font-weight:400;
+    letter-spacing:-.065em;
+}}
+.hero-sub {{
+    margin-top:20px;
+    max-width:500px;
+    color:var(--muted);
+    font-size:18px;
+    line-height:1.7;
+}}
+.cover-panel {{
+    background:radial-gradient(circle at 15% 15%, rgba(72,98,255,.18), transparent 34%),
+               radial-gradient(circle at 85% 22%, rgba(225,75,90,.15), transparent 28%),
+               radial-gradient(circle at 70% 85%, rgba(215,90,57,.15), transparent 30%),
+               var(--paper);
+    border:1px solid var(--line);
+    border-radius:28px;
+    padding:22px;
+    box-shadow:var(--shadow);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    min-height:74svh;
+    overflow:hidden;
+    position:relative;
+}}
+.cover-panel::after {{
+    content:"WAR";
+    position:absolute;
+    right:18px;
+    bottom:-8px;
+    font-size:clamp(84px,18vw,240px);
+    line-height:.8;
+    font-family:Georgia,"Times New Roman",serif;
+    color:rgba(17,17,17,.06);
+    letter-spacing:-.08em;
+}}
+.stats {{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+}}
+.stat {{
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:14px;
+    background:rgba(255,255,255,.52);
+    backdrop-filter:blur(10px);
+}}
+.stat .num {{
+    font-family:Georgia,serif;
+    font-size:34px;
+    line-height:1;
+}}
+.stat .lab {{
+    margin-top:8px;
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.4;
+}}
+.editor-note {{
+    max-width:42ch;
+    font-size:16px;
+    line-height:1.75;
+}}
+.cover-bottom {{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    align-items:end;
+}}
+.cover-list {{
+    list-style:none;
+    margin:0;
+    padding:0;
+    font-size:14px;
+    line-height:1.8;
+}}
+.cover-list li::before {{
+    content:"•";
+    margin-right:8px;
+}}
+.nav {{
+    position:sticky;
+    top:0;
+    z-index:20;
+    display:flex;
+    gap:10px;
+    overflow-x:auto;
+    padding:14px 0 16px;
+    background:rgba(244,241,232,.92);
+    backdrop-filter:blur(12px);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+}}
+.nav a, .nav button.filter {{
+    white-space:nowrap;
+    text-decoration:none;
+    font-size:13px;
+    padding:10px 14px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:rgba(255,255,255,.55);
+    color:var(--ink);
+}}
+.nav button.filter.active {{
+    background:var(--ink);
+    color:#fff;
+    border-color:var(--ink);
+}}
+.section-head {{
+    display:flex;
+    justify-content:space-between;
+    gap:24px;
+    align-items:end;
+    padding:56px 0 18px;
+    border-bottom:1px solid var(--ink);
+}}
+.section-head h2 {{
+    margin:0;
+    font-family:Georgia,"Times New Roman","Songti SC",serif;
+    font-size:48px;
+    line-height:1;
+    font-weight:400;
+    letter-spacing:-.04em;
+}}
+.section-head p {{
+    margin:0;
+    max-width:640px;
+    color:var(--muted);
+    line-height:1.75;
+}}
+.signals {{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+    margin-top:26px;
+}}
+.signal-card {{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:20px;
+    box-shadow:var(--shadow);
+    min-height:280px;
+}}
+.signal-top {{
+    display:flex;
+    justify-content:space-between;
+    color:var(--muted);
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+}}
+.signal-card h3 {{
+    margin:42px 0 14px;
+    font-family:Georgia,"Times New Roman","Songti SC",serif;
+    font-size:34px;
+    line-height:1.1;
+    font-weight:400;
+    letter-spacing:-.03em;
+}}
+.signal-card p {{
+    margin:0;
+    line-height:1.75;
+}}
+.projects {{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    margin-top:22px;
+}}
+.project {{
+    display:grid;
+    grid-template-columns:1fr 1.08fr;
+    gap:18px;
+}}
+.project.layout-b {{
+    grid-template-columns:1.08fr 1fr;
+}}
+.project.layout-b .project-visual {{
+    order:2;
+}}
+.project.layout-b .project-content {{
+    order:1;
+}}
+.project-visual, .project-content {{
+    border:1px solid var(--line);
+    border-radius:26px;
+    background:var(--paper);
+    box-shadow:var(--shadow);
+}}
+.project-visual {{
+    min-height:420px;
+    padding:20px;
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}}
+.project-visual::before {{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        radial-gradient(circle at 18% 18%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 30%),
+        radial-gradient(circle at 78% 22%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 24%),
+        linear-gradient(135deg, color-mix(in srgb, var(--accent) 10%, #fff), transparent 60%);
+    pointer-events:none;
+}}
+.project-visual.digital::after,
+.project-visual.type::after,
+.project-visual.photo::after,
+.project-visual.brand::after,
+.project-visual.ai-brand::after,
+.project-visual.public::after,
+.project-visual.film::after,
+.project-visual.illustration::after,
+.project-visual.editorial::after {{
+    content:"";
+    position:absolute;
+    inset:auto 18px 18px auto;
+    width:144px;
+    height:144px;
+    border-radius:24px;
+    border:1px solid color-mix(in srgb, var(--accent) 35%, #ffffff);
+    opacity:.55;
+}}
+.project-visual.digital::after {{
+    background:
+        linear-gradient(180deg, transparent 0 18%, rgba(61,107,255,.18) 18% 20%, transparent 20% 38%, rgba(61,107,255,.18) 38% 40%, transparent 40% 58%, rgba(61,107,255,.18) 58% 60%, transparent 60%);
+}}
+.project-visual.type::after {{
+    content:"Aa";
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:Georgia,serif;
+    font-size:62px;
+    color:var(--accent);
+    background:#fff9;
+}}
+.project-visual.photo::after {{
+    background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(111,91,255,.2));
+    transform:rotate(-6deg);
+}}
+.project-visual.brand::after, .project-visual.ai-brand::after, .project-visual.public::after, .project-visual.editorial::after {{
+    background:
+      repeating-linear-gradient(0deg,transparent 0 14px,rgba(0,0,0,.06) 14px 15px),
+      linear-gradient(180deg,rgba(255,255,255,.88),rgba(255,255,255,.38));
+}}
+.project-visual.film::after {{
+    width:160px; height:108px; border-radius:18px;
+    background:
+      linear-gradient(90deg, rgba(0,0,0,.18) 0 6%, transparent 6% 94%, rgba(0,0,0,.18) 94% 100%),
+      linear-gradient(180deg,rgba(255,255,255,.9), rgba(58,125,122,.18));
+}}
+.project-visual.illustration::after {{
+    border-radius:50%;
+    background:radial-gradient(circle at 45% 45%, rgba(255,255,255,.9), rgba(107,96,255,.24));
+}}
+.visual-top {{
+    position:relative;
+    z-index:1;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:12px;
+}}
+.badge {{
+    font-size:12px;
+    padding:8px 11px;
+    border-radius:999px;
+    border:1px solid color-mix(in srgb, var(--accent) 35%, var(--line));
+    background:rgba(255,255,255,.7);
+    backdrop-filter:blur(6px);
+}}
+.issue-no {{
+    font-family:Georgia,serif;
+    font-size:18px;
+    color:var(--muted);
+}}
+.visual-word {{
+    position:relative;
+    z-index:1;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(82px,11vw,180px);
+    line-height:.82;
+    letter-spacing:-.08em;
+    color:var(--accent);
+    opacity:.88;
+}}
+.visual-title {{
+    position:relative;
+    z-index:1;
+    max-width:70%;
+    font-family:Georgia,"Times New Roman","Songti SC",serif;
+    font-size:clamp(24px,3.4vw,44px);
+    line-height:1.04;
+    font-weight:400;
+    letter-spacing:-.035em;
+}}
+.visual-note {{
+    position:relative;
+    z-index:1;
+    max-width:80%;
+    color:#333;
+    font-size:14px;
+    line-height:1.7;
+}}
+.project-content {{
+    padding:22px 22px 18px;
+}}
+.project-meta {{
+    font-size:12px;
+    color:var(--muted);
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    line-height:1.6;
+}}
+.project-content h2 {{
+    margin:14px 0 10px;
+    font-family:Georgia,"Times New Roman","Songti SC",serif;
+    font-size:clamp(32px,4vw,62px);
+    line-height:.98;
+    font-weight:400;
+    letter-spacing:-.04em;
+}}
+.summary {{
+    margin:0 0 20px;
+    font-size:17px;
+    line-height:1.75;
+    color:#222;
+}}
+.analysis-grid, .takeaway-grid {{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+    margin-top:14px;
+}}
+.analysis-grid section, .takeaway-grid section {{
+    border-top:1px solid var(--line);
+    padding-top:12px;
+}}
+.analysis-grid h3, .takeaway-grid h3 {{
+    margin:0 0 12px;
+    font-size:12px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--muted);
+}}
+.analysis-grid p, .takeaway-grid p, .takeaway-grid li {{
+    margin:0;
+    font-size:15px;
+    line-height:1.75;
+}}
+.takeaway-grid ol {{
+    margin:0;
+    padding-left:18px;
+}}
+.avoid {{
+    background:linear-gradient(180deg,#f0ece2,#eee8dd);
+    border-radius:18px;
+    padding:14px 14px 10px !important;
+    border-top:none !important;
+}}
+.scores {{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}}
+.score {{
+    display:grid;
+    grid-template-columns:92px 1fr 36px;
+    gap:10px;
+    align-items:center;
+}}
+.score-label {{
+    font-size:13px;
+    color:#343434;
+}}
+.bar {{
+    height:8px;
+    border-radius:999px;
+    background:#e6e2d7;
+    overflow:hidden;
+}}
+.bar span {{
+    display:block;
+    height:100%;
+    border-radius:999px;
+    background:linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #fff));
+}}
+.score-num {{
+    text-align:right;
+    font-size:12px;
+    color:var(--muted);
+}}
+.project-footer {{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:14px;
+    margin-top:18px;
+    padding-top:16px;
+    border-top:1px solid var(--line);
+    flex-wrap:wrap;
+}}
+.project-footer a {{
+    text-decoration:none;
+    border-bottom:1px solid var(--ink);
+    padding-bottom:2px;
+    font-size:14px;
+}}
+.rating-chip {{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:8px 12px;
+    border-radius:999px;
+    background:#fff;
+    border:1px solid var(--line);
+    font-size:13px;
+}}
+.method {{
+    display:grid;
+    grid-template-columns:.9fr 1.1fr;
+    gap:18px;
+    margin-top:22px;
+}}
+.method-card {{
+    border:1px solid var(--line);
+    border-radius:26px;
+    background:var(--paper);
+    box-shadow:var(--shadow);
+    padding:22px;
+}}
+.method-card h3 {{
+    margin:0 0 18px;
+    font-family:Georgia,"Times New Roman","Songti SC",serif;
+    font-size:34px;
+    font-weight:400;
+    letter-spacing:-.03em;
+}}
+.method-card p, .method-card li {{
+    font-size:15px;
+    line-height:1.8;
+}}
+.method-card ul {{
+    margin:0;
+    padding-left:18px;
+}}
+.tools {{
+    position:fixed;
+    right:max(16px, env(safe-area-inset-right));
+    bottom:max(16px, env(safe-area-inset-bottom));
+    display:flex;
+    gap:10px;
+    z-index:30;
+}}
+.tool-btn {{
+    border:none;
+    border-radius:999px;
+    background:var(--ink);
+    color:#fff;
+    padding:12px 16px;
+    box-shadow:0 10px 24px rgba(0,0,0,.18);
+    font-size:14px;
+}}
+.footer {{
+    margin-top:30px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.8;
+}}
+.hidden {{ display:none !important; }}
+
+@media (max-width: 980px) {{
+    .hero {{
+        grid-template-columns:1fr;
+        min-height:auto;
+        padding-top:8px;
+    }}
+    .cover-panel {{
+        min-height:560px;
+    }}
+    .cover-bottom {{
+        grid-template-columns:1fr;
+    }}
+    .signals, .method, .project, .project.layout-b, .analysis-grid, .takeaway-grid {{
+        grid-template-columns:1fr;
+    }}
+    .project.layout-b .project-visual, .project.layout-b .project-content {{
+        order:unset;
+    }}
+    .project-visual {{
+        min-height:400px;
+    }}
+    .visual-title, .visual-note {{
+        max-width:100%;
+    }}
+    .section-head {{
+        display:block;
+    }}
+    .section-head p {{
+        margin-top:10px;
+    }}
+}}
+@media (max-width: 720px) {{
+    .page {{
+        padding-top:14px;
+        padding-bottom:88px;
+    }}
+    .hero {{
+        gap:18px;
+    }}
+    .hero-sub {{
+        font-size:16px;
+    }}
+    .cover-panel {{
+        padding:18px;
+        min-height:500px;
+        border-radius:24px;
+    }}
+    .stats {{
+        grid-template-columns:repeat(3,1fr);
+    }}
+    .stat {{
+        padding:12px;
+    }}
+    .stat .num {{
+        font-size:26px;
+    }}
+    .section-head {{
+        padding:44px 0 14px;
+    }}
+    .section-head h2 {{
+        font-size:38px;
+    }}
+    .signal-card {{
+        min-height:auto;
+    }}
+    .signal-card h3 {{
+        margin-top:26px;
+        font-size:28px;
+    }}
+    .project-visual {{
+        min-height:360px;
+        padding:16px;
+    }}
+    .visual-word {{
+        font-size:96px;
+    }}
+    .visual-title {{
+        font-size:28px;
+    }}
+    .project-content {{
+        padding:18px 16px 16px;
+    }}
+    .project-content h2 {{
+        font-size:36px;
+    }}
+    .summary {{
+        font-size:16px;
+    }}
+    .score {{
+        grid-template-columns:84px 1fr 32px;
+    }}
+    .nav {{
+        padding:12px 0 14px;
+    }}
+    .nav a, .nav button.filter {{
+        font-size:12px;
+        padding:9px 12px;
+    }}
+}}
+@media print {{
+    body {{
+        background:#fff;
+    }}
+    .page {{
+        width:100%;
+        padding:0;
+    }}
+    .hero {{
+        min-height:auto;
+        page-break-inside:avoid;
+    }}
+    .nav, .tools {{
+        display:none;
+    }}
+    .project, .signal-card, .method-card {{
+        break-inside:avoid-page;
+    }}
+    .project {{
+        margin-bottom:8mm;
+    }}
+    .project-visual, .project-content, .signal-card, .method-card {{
+        box-shadow:none;
+        background:#fff;
+    }}
+    @page {{
+        size:A4;
+        margin:14mm;
+    }}
+}}
+</style>
+</head>
+<body>
+<div class="page">
+    <header class="hero" id="top">
+        <section>
+            <div class="kicker">Issue 02 · Weekly Aesthetic Review</div>
+            <h1>每周<br>审美周报</h1>
+            <div class="hero-sub">
+                2026.08.24 — 2026.08.30。<br>
+                这一版改成了真正的 <strong>mobile-first digital magazine</strong>：先保证手机上的封面感、尺度反差和阅读节奏，再扩展到桌面。
+            </div>
+        </section>
+        <aside class="cover-panel">
+            <div class="stats">
+                <div class="stat"><div class="num">10</div><div class="lab">本期入选项目</div></div>
+                <div class="stat"><div class="num">6</div><div class="lab">覆盖核心类别</div></div>
+                <div class="stat"><div class="num">3</div><div class="lab">本周视觉信号</div></div>
+            </div>
+            <div class="cover-bottom">
+                <div class="editor-note">
+                    我们不把“第一眼很炸”直接等同于高审美。本期所有项目都必须满足：形式有理由、系统能成立、去掉流行滤镜后底层仍值得学。
+                </div>
+                <ul class="cover-list">
+                    <li>覆盖网站 / 品牌 / 字体 / 摄影 / 电影 / 出版</li>
+                    <li>逐项提供审美评级、语法拆解、可学与误学点</li>
+                    <li>加入评分拆解，让“为什么是 A 而不是 A+”更具体</li>
+                </ul>
+            </div>
+        </aside>
+    </header>
+
+    <nav class="nav" aria-label="目录与筛选">
+        <a href="#signals">视觉趋势</a>
+        <a href="#projects">10 个项目</a>
+        <a href="#threshold">审美门槛</a>
+        <button class="filter active" data-filter="all" type="button">全部</button>
+        <button class="filter" data-filter="网站 / 数字体验" type="button">网站</button>
+        <button class="filter" data-filter="品牌 / 酒店" type="button">品牌</button>
+        <button class="filter" data-filter="海报 / 字体 / 品牌" type="button">字体/海报</button>
+        <button class="filter" data-filter="摄影 / 档案" type="button">摄影</button>
+        <button class="filter" data-filter="电影 / 影像 / 品牌" type="button">电影/影像</button>
+        <button class="filter" data-filter="出版 / 摄影 / 插画" type="button">出版</button>
+    </nav>
+
+    <section id="signals">
+        <div class="section-head">
+            <h2>本周 3 个视觉信号</h2>
+            <p>趋势不是给你照搬的风格菜单。真正值得长期吸收的，是能沉淀成方法与判断标准的那部分。</p>
+        </div>
+        <div class="signals">
+            
+    <article class="signal-card">
+        <div class="signal-top">
+            <span>01</span><span>值得长期吸收</span>
+        </div>
+        <h3>系统正在取代单一视觉符号</h3>
+        <p>本周最强的共性不是某种流行颜色，而是“机制”。成熟设计越来越像一套可以持续运行的规则，而不是一张漂亮 Key Visual。</p>
+    </article>
+    
+    <article class="signal-card">
+        <div class="signal-top">
+            <span>02</span><span>值得长期吸收</span>
+        </div>
+        <h3>真实感重新回到关系与材料</h3>
+        <p>从摄影、影像到地方品牌，可信的真实感更多来自对象关系、长期观察、档案与材料痕迹，而不是胶片滤镜。</p>
+    </article>
+    
+    <article class="signal-card">
+        <div class="signal-top">
+            <span>03</span><span>短期趋势，需谨慎</span>
+        </div>
+        <h3>反 AI cliché 正在变成新的 cliché</h3>
+        <p>越来越多科技品牌用温和插画与人文语气逃离赛博模板，这是积极变化，但也可能迅速模板化。</p>
+    </article>
+    
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="section-head">
+            <h2>10 个项目</h2>
+            <p>这一版不再只是“同一个模板重复十次”。每个项目都保留统一系统，但通过不同视觉面板建立更强的编辑节奏与尺度变化。</p>
+        </div>
+        <div class="projects" id="projectList">
+            
+    <article class="project layout-a" data-category="网站 / 数字体验">
+        <div class="project-visual digital" style="--accent:#3D6BFF">
+            <div class="visual-top">
+                <span class="badge">网站 / 数字体验</span>
+                <span class="issue-no">01</span>
+            </div>
+            <div class="visual-word">A</div>
+            <div class="visual-title">AI in Design Report 2026</div>
+            <div class="visual-note">把一份研究报告真正转化成数字编辑体验：数据、章节、交互、动效与阅读节奏属于同一套视觉系统，而不是“给报告加动画”。</div>
+        </div>
+        <div class="project-content">
+            <div class="project-meta">++hellohello / SEB® / Pablo Picart / Ismael Martínez · International · 2026-08-26</div>
+            <h2>AI in Design Report 2026</h2>
+            <p class="summary">把一份研究报告真正转化成数字编辑体验：数据、章节、交互、动效与阅读节奏属于同一套视觉系统，而不是“给报告加动画”。</p>
+            <div class="analysis-grid">
+                <section>
+                    <h3>核心视觉语法</h3>
+                    <p>编辑式信息架构、数据可视化、章节化叙事、克制动效，阅读节奏由信息结构驱动。</p>
+                </section>
+                <section class="scores-wrap">
+                    <h3>审美评分拆解</h3>
+                    <div class="scores">
+                        
+        <div class="score">
+            <div class="score-label">Concept</div>
+            <div class="bar"><span style="width:95%"></span></div>
+            <div class="score-num">95</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Typography</div>
+            <div class="bar"><span style="width:89%"></span></div>
+            <div class="score-num">89</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Composition</div>
+            <div class="bar"><span style="width:92%"></span></div>
+            <div class="score-num">92</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">System</div>
+            <div class="bar"><span style="width:96%"></span></div>
+            <div class="score-num">96</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Originality</div>
+            <div class="bar"><span style="width:87%"></span></div>
+            <div class="score-num">87</div>
+        </div>
+        
+                    </div>
+                </section>
+            </div>
+            <div class="takeaway-grid">
+                <section>
+                    <h3>最值得学习</h3>
+                    <ol><li>先设计阅读节奏，再设计动效</li><li>数据图表也要服从整体视觉系统</li><li>复杂信息适合用章节与层级递进降低认知负担</li></ol>
+                </section>
+                <section class="avoid">
+                    <h3>不建议照搬</h3>
+                    <p>不要把滚动动画、视差、悬停效果当成数字高级感。交互必须帮助阅读，否则只会增加负担。</p>
+                </section>
+            </div>
+            <div class="project-footer">
+                <span class="rating-chip">审美评级 A</span>
+                <a href="https://www.awwwards.com/sites/ai-in-design-report-2026" target="_blank" rel="noopener noreferrer">原项目入口 ↗</a>
+            </div>
+        </div>
+    </article>
+    
+    <article class="project layout-b" data-category="品牌 / 酒店">
+        <div class="project-visual brand" style="--accent:#A86D3D">
+            <div class="visual-top">
+                <span class="badge">品牌 / 酒店</span>
+                <span class="issue-no">02</span>
+            </div>
+            <div class="visual-word">A-</div>
+            <div class="visual-title">The Kithmore</div>
+            <div class="visual-note">精品酒店品牌很容易落入“高级衬线体 + 米色 + 摄影”的公式，这个项目更值得看的是它如何把 St Andrews 的地方感与社交属性转成品牌性格。</div>
+        </div>
+        <div class="project-content">
+            <div class="project-meta">Crown Creative · St Andrews, Scotland · 2026-08-24</div>
+            <h2>The Kithmore</h2>
+            <p class="summary">精品酒店品牌很容易落入“高级衬线体 + 米色 + 摄影”的公式，这个项目更值得看的是它如何把 St Andrews 的地方感与社交属性转成品牌性格。</p>
+            <div class="analysis-grid">
+                <section>
+                    <h3>核心视觉语法</h3>
+                    <p>编辑型品牌系统、地域语境、酒店摄影、精细字体层级，强调场所感而不是抽象奢华。</p>
+                </section>
+                <section class="scores-wrap">
+                    <h3>审美评分拆解</h3>
+                    <div class="scores">
+                        
+        <div class="score">
+            <div class="score-label">Concept</div>
+            <div class="bar"><span style="width:88%"></span></div>
+            <div class="score-num">88</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Typography</div>
+            <div class="bar"><span style="width:91%"></span></div>
+            <div class="score-num">91</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Composition</div>
+            <div class="bar"><span style="width:86%"></span></div>
+            <div class="score-num">86</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">System</div>
+            <div class="bar"><span style="width:90%"></span></div>
+            <div class="score-num">90</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Originality</div>
+            <div class="bar"><span style="width:82%"></span></div>
+            <div class="score-num">82</div>
+        </div>
+        
+                    </div>
+                </section>
+            </div>
+            <div class="takeaway-grid">
+                <section>
+                    <h3>最值得学习</h3>
+                    <ol><li>高端品牌不一定依赖冷淡和疏离</li><li>把地点本身变成视觉资产</li><li>品牌摄影和文字语气应属于同一种性格</li></ol>
+                </section>
+                <section class="avoid">
+                    <h3>不建议照搬</h3>
+                    <p>不要只复制酒店品牌常见的衬线字体、米白色和大留白；没有地方语境时很容易成为模板。</p>
+                </section>
+            </div>
+            <div class="project-footer">
+                <span class="rating-chip">审美评级 A-</span>
+                <a href="https://the-brandidentity.com/project/crown-creative-positions-the-kithmore-as-the-heartbeat-of-st-andrews" target="_blank" rel="noopener noreferrer">原项目入口 ↗</a>
+            </div>
+        </div>
+    </article>
+    
+    <article class="project layout-a" data-category="海报 / 字体 / 品牌">
+        <div class="project-visual type" style="--accent:#E14B5A">
+            <div class="visual-top">
+                <span class="badge">海报 / 字体 / 品牌</span>
+                <span class="issue-no">03</span>
+            </div>
+            <div class="visual-word">A+</div>
+            <div class="visual-title">Phion Symphony Orchestra Identity</div>
+            <div class="visual-note">这是本期最完整的“概念直接进入字体系统”的案例之一。GT Planar 的连续倾斜轴被当作指挥棒动作的视觉对应，形式不是装饰，而是品牌核心机制。</div>
+        </div>
+        <div class="project-content">
+            <div class="project-meta">Studio Thonik · Amsterdam, Netherlands · 2026-08-26</div>
+            <h2>Phion Symphony Orchestra Identity</h2>
+            <p class="summary">这是本期最完整的“概念直接进入字体系统”的案例之一。GT Planar 的连续倾斜轴被当作指挥棒动作的视觉对应，形式不是装饰，而是品牌核心机制。</p>
+            <div class="analysis-grid">
+                <section>
+                    <h3>核心视觉语法</h3>
+                    <p>可变字体、角度变化、音乐节奏映射、高对比版式；字体倾斜幅度承担情绪与节奏。</p>
+                </section>
+                <section class="scores-wrap">
+                    <h3>审美评分拆解</h3>
+                    <div class="scores">
+                        
+        <div class="score">
+            <div class="score-label">Concept</div>
+            <div class="bar"><span style="width:98%"></span></div>
+            <div class="score-num">98</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Typography</div>
+            <div class="bar"><span style="width:97%"></span></div>
+            <div class="score-num">97</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Composition</div>
+            <div class="bar"><span style="width:91%"></span></div>
+            <div class="score-num">91</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">System</div>
+            <div class="bar"><span style="width:95%"></span></div>
+            <div class="score-num">95</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Originality</div>
+            <div class="bar"><span style="width:92%"></span></div>
+            <div class="score-num">92</div>
+        </div>
+        
+                    </div>
+                </section>
+            </div>
+            <div class="takeaway-grid">
+                <section>
+                    <h3>最值得学习</h3>
+                    <ol><li>优先寻找可重复运行的视觉机制</li><li>让字体成为动作而不只是字形</li><li>品牌系统应允许不同内容有不同情绪，但仍然可识别</li></ol>
+                </section>
+                <section class="avoid">
+                    <h3>不建议照搬</h3>
+                    <p>不要看到 variable font 就随意拉伸、倾斜。没有概念约束时，变化越多反而越廉价。</p>
+                </section>
+            </div>
+            <div class="project-footer">
+                <span class="rating-chip">审美评级 A+</span>
+                <a href="https://www.itsnicethat.com/articles/studio-thonik-phion-symphony-orchestra-graphic-design-discover-260826" target="_blank" rel="noopener noreferrer">原项目入口 ↗</a>
+            </div>
+        </div>
+    </article>
+    
+    <article class="project layout-b" data-category="摄影 / 档案">
+        <div class="project-visual photo" style="--accent:#6F5BFF">
+            <div class="visual-top">
+                <span class="badge">摄影 / 档案</span>
+                <span class="issue-no">04</span>
+            </div>
+            <div class="visual-word">A</div>
+            <div class="visual-title">The Warehouse Project — 20 Year Archive</div>
+            <div class="visual-note">真正值得看的不是“夜店摄影很有氛围”，而是 20 年跨度如何把汗、烟雾、闪光、拥挤和群体身体变成一套文化档案。</div>
+        </div>
+        <div class="project-content">
+            <div class="project-meta">Gary Brown / Harriet Bols / Jody Hartley 等 · Manchester, UK · 2026-08-26</div>
+            <h2>The Warehouse Project — 20 Year Archive</h2>
+            <p class="summary">真正值得看的不是“夜店摄影很有氛围”，而是 20 年跨度如何把汗、烟雾、闪光、拥挤和群体身体变成一套文化档案。</p>
+            <div class="analysis-grid">
+                <section>
+                    <h3>核心视觉语法</h3>
+                    <p>纪实快照、强闪光、高反差、运动模糊、群体密度，技术上的“不完美”与现场经验一致。</p>
+                </section>
+                <section class="scores-wrap">
+                    <h3>审美评分拆解</h3>
+                    <div class="scores">
+                        
+        <div class="score">
+            <div class="score-label">Concept</div>
+            <div class="bar"><span style="width:90%"></span></div>
+            <div class="score-num">90</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Typography</div>
+            <div class="bar"><span style="width:72%"></span></div>
+            <div class="score-num">72</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Composition</div>
+            <div class="bar"><span style="width:93%"></span></div>
+            <div class="score-num">93</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">System</div>
+            <div class="bar"><span style="width:84%"></span></div>
+            <div class="score-num">84</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Originality</div>
+            <div class="bar"><span style="width:88%"></span></div>
+            <div class="score-num">88</div>
+        </div>
+        
+                    </div>
+                </section>
+            </div>
+            <div class="takeaway-grid">
+                <section>
+                    <h3>最值得学习</h3>
+                    <ol><li>纪实摄影首先要建立现场关系</li><li>长期项目会把单张照片提升为文化记录</li><li>允许模糊、遮挡和过曝承担真实感</li></ol>
+                </section>
+                <section class="avoid">
+                    <h3>不建议照搬</h3>
+                    <p>不要把强闪、颗粒和拖影直接套在任何夜景上；脱离真实场景之后，它们只是“club aesthetic”。</p>
+                </section>
+            </div>
+            <div class="project-footer">
+                <span class="rating-chip">审美评级 A</span>
+                <a href="https://www.itsnicethat.com/features/the-warehouse-project-20th-anniversary-photography-spotlight-260826" target="_blank" rel="noopener noreferrer">原项目入口 ↗</a>
+            </div>
+        </div>
+    </article>
+    
+    <article class="project layout-a" data-category="品牌 / AI / 数字产品">
+        <div class="project-visual ai-brand" style="--accent:#2C9A68">
+            <div class="visual-top">
+                <span class="badge">品牌 / AI / 数字产品</span>
+                <span class="issue-no">05</span>
+            </div>
+            <div class="visual-word">B+</div>
+            <div class="visual-title">Untold Rebrand</div>
+            <div class="visual-note">值得入选不代表毫无争议。这个案例有成熟的品牌完成度，也提出一个重要问题：当品牌试图摆脱 AI cliché，却仍用生成式 AI 构建插画系统时，视觉伦理与可信度怎么处理？</div>
+        </div>
+        <div class="project-content">
+            <div class="project-meta">The Working Assembly · USA · 2026-08-26</div>
+            <h2>Untold Rebrand</h2>
+            <p class="summary">值得入选不代表毫无争议。这个案例有成熟的品牌完成度，也提出一个重要问题：当品牌试图摆脱 AI cliché，却仍用生成式 AI 构建插画系统时，视觉伦理与可信度怎么处理？</p>
+            <div class="analysis-grid">
+                <section>
+                    <h3>核心视觉语法</h3>
+                    <p>温和插画、时间戳式文本、日记式信息、柔和品牌语气，主动避开传统 AI 视觉 cliché。</p>
+                </section>
+                <section class="scores-wrap">
+                    <h3>审美评分拆解</h3>
+                    <div class="scores">
+                        
+        <div class="score">
+            <div class="score-label">Concept</div>
+            <div class="bar"><span style="width:80%"></span></div>
+            <div class="score-num">80</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Typography</div>
+            <div class="bar"><span style="width:85%"></span></div>
+            <div class="score-num">85</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Composition</div>
+            <div class="bar"><span style="width:83%"></span></div>
+            <div class="score-num">83</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">System</div>
+            <div class="bar"><span style="width:88%"></span></div>
+            <div class="score-num">88</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Originality</div>
+            <div class="bar"><span style="width:75%"></span></div>
+            <div class="score-num">75</div>
+        </div>
+        
+                    </div>
+                </section>
+            </div>
+            <div class="takeaway-grid">
+                <section>
+                    <h3>最值得学习</h3>
+                    <ol><li>科技产品不必长得像科技产品</li><li>视觉系统应回应真实使用场景和情绪</li><li>品牌判断也包含媒介与生产方式的判断</li></ol>
+                </section>
+                <section class="avoid">
+                    <h3>不建议照搬</h3>
+                    <p>不要因为最终画面“很人文”就忽略生产逻辑。AI 生成内容是否适合品牌，应结合语境与用户信任判断。</p>
+                </section>
+            </div>
+            <div class="project-footer">
+                <span class="rating-chip">审美评级 B+</span>
+                <a href="https://www.creativeboom.com/inspiration/this-rebrand-of-voice-journaling-app-untold-shows-what-happens-when-ai-branding-doesnt-look-like-ai/" target="_blank" rel="noopener noreferrer">原项目入口 ↗</a>
+            </div>
+        </div>
+    </article>
+    
+    <article class="project layout-b" data-category="公共空间 / 品牌">
+        <div class="project-visual public" style="--accent:#C9508C">
+            <div class="visual-top">
+                <span class="badge">公共空间 / 品牌</span>
+                <span class="issue-no">06</span>
+            </div>
+            <div class="visual-word">A-</div>
+            <div class="visual-title">Ashton-in-Makerfield Public Square Identity</div>
+            <div class="visual-note">地方品牌经常把“历史元素”变成装饰符号；这个项目更值得学习的是从真实社区更新与“making”概念出发，让视觉身份承担城市重建叙事。</div>
+        </div>
+        <div class="project-content">
+            <div class="project-meta">StudioDBD · Greater Manchester, UK · 2026-08-25</div>
+            <h2>Ashton-in-Makerfield Public Square Identity</h2>
+            <p class="summary">地方品牌经常把“历史元素”变成装饰符号；这个项目更值得学习的是从真实社区更新与“making”概念出发，让视觉身份承担城市重建叙事。</p>
+            <div class="analysis-grid">
+                <section>
+                    <h3>核心视觉语法</h3>
+                    <p>地方视觉档案、公共空间导视感、制造语汇、社区叙事；视觉表达像正在生长的地方系统。</p>
+                </section>
+                <section class="scores-wrap">
+                    <h3>审美评分拆解</h3>
+                    <div class="scores">
+                        
+        <div class="score">
+            <div class="score-label">Concept</div>
+            <div class="bar"><span style="width:89%"></span></div>
+            <div class="score-num">89</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Typography</div>
+            <div class="bar"><span style="width:84%"></span></div>
+            <div class="score-num">84</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Composition</div>
+            <div class="bar"><span style="width:86%"></span></div>
+            <div class="score-num">86</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">System</div>
+            <div class="bar"><span style="width:89%"></span></div>
+            <div class="score-num">89</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Originality</div>
+            <div class="bar"><span style="width:81%"></span></div>
+            <div class="score-num">81</div>
+        </div>
+        
+                    </div>
+                </section>
+            </div>
+            <div class="takeaway-grid">
+                <section>
+                    <h3>最值得学习</h3>
+                    <ol><li>地方品牌先理解当地人，再设计符号</li><li>公共项目识别系统要兼顾亲近感与长期性</li><li>从真实行为和产业语言寻找形式</li></ol>
+                </section>
+                <section class="avoid">
+                    <h3>不建议照搬</h3>
+                    <p>不要把地方性简化成复古招牌、旧照片或方言字体；这些只是素材，不是地方文化本身。</p>
+                </section>
+            </div>
+            <div class="project-footer">
+                <span class="rating-chip">审美评级 A-</span>
+                <a href="https://www.creativeboom.com/inspiration/the-worlds-press-descended-on-ashton-in-makerfield-and-missed-the-real-story-studiodbd-didnt/" target="_blank" rel="noopener noreferrer">原项目入口 ↗</a>
+            </div>
+        </div>
+    </article>
+    
+    <article class="project layout-a" data-category="电影 / 影像 / 品牌">
+        <div class="project-visual film" style="--accent:#3A7D7A">
+            <div class="visual-top">
+                <span class="badge">电影 / 影像 / 品牌</span>
+                <span class="issue-no">07</span>
+            </div>
+            <div class="visual-word">A</div>
+            <div class="visual-title">Tottenham Til I Die</div>
+            <div class="visual-note">体育品牌最常见的方式是明星、速度、胜利与煽情剪辑，这支片子反而把镜头交给社区、街道和普通球迷。真正的“品牌感”来自归属，而不是视觉包装。</div>
+        </div>
+        <div class="project-content">
+            <div class="project-meta">Alfie Whiteman / Blind Faith / Somesuch · London, UK · 2026-08-24</div>
+            <h2>Tottenham Til I Die</h2>
+            <p class="summary">体育品牌最常见的方式是明星、速度、胜利与煽情剪辑，这支片子反而把镜头交给社区、街道和普通球迷。真正的“品牌感”来自归属，而不是视觉包装。</p>
+            <div class="analysis-grid">
+                <section>
+                    <h3>核心视觉语法</h3>
+                    <p>纪实肖像、社区群像、街区环境、克制叙事；人物被置于真实生活空间而不是广告布景。</p>
+                </section>
+                <section class="scores-wrap">
+                    <h3>审美评分拆解</h3>
+                    <div class="scores">
+                        
+        <div class="score">
+            <div class="score-label">Concept</div>
+            <div class="bar"><span style="width:92%"></span></div>
+            <div class="score-num">92</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Typography</div>
+            <div class="bar"><span style="width:68%"></span></div>
+            <div class="score-num">68</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Composition</div>
+            <div class="bar"><span style="width:90%"></span></div>
+            <div class="score-num">90</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">System</div>
+            <div class="bar"><span style="width:83%"></span></div>
+            <div class="score-num">83</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Originality</div>
+            <div class="bar"><span style="width:86%"></span></div>
+            <div class="score-num">86</div>
+        </div>
+        
+                    </div>
+                </section>
+            </div>
+            <div class="takeaway-grid">
+                <section>
+                    <h3>最值得学习</h3>
+                    <ol><li>品牌影像可以从人物关系而不是产品卖点出发</li><li>真实地点本身就是美术设计</li><li>人物选择比后期滤镜更决定气质</li></ol>
+                </section>
+                <section class="avoid">
+                    <h3>不建议照搬</h3>
+                    <p>不要把“真实感”理解为手持、胶片颗粒和随意构图。真实感首先来自对象、关系和观察。</p>
+                </section>
+            </div>
+            <div class="project-footer">
+                <span class="rating-chip">审美评级 A</span>
+                <a href="https://www.creativeboom.com/inspiration/alfie-whiteman-swaps-goal-for-the-lens-in-tottenhams-love-letter-to-its-fans/" target="_blank" rel="noopener noreferrer">原项目入口 ↗</a>
+            </div>
+        </div>
+    </article>
+    
+    <article class="project layout-b" data-category="插画 / 漫画 / 叙事">
+        <div class="project-visual illustration" style="--accent:#D75A39">
+            <div class="visual-top">
+                <span class="badge">插画 / 漫画 / 叙事</span>
+                <span class="issue-no">08</span>
+            </div>
+            <div class="visual-word">A</div>
+            <div class="visual-title">Picking up a Toad</div>
+            <div class="visual-note">作品把旅行日记、丧亲经验、自然观察与魔幻现实主义组合在一起。亮粉和绿色并没有削弱沉重主题，反而让悲伤与生命力并置。</div>
+        </div>
+        <div class="project-content">
+            <div class="project-meta">Holly Thomas · London, UK · 2026-08-26</div>
+            <h2>Picking up a Toad</h2>
+            <p class="summary">作品把旅行日记、丧亲经验、自然观察与魔幻现实主义组合在一起。亮粉和绿色并没有削弱沉重主题，反而让悲伤与生命力并置。</p>
+            <div class="analysis-grid">
+                <section>
+                    <h3>核心视觉语法</h3>
+                    <p>手写文字、连环画结构、高饱和自然色、拟人化环境、日记式连续叙事。</p>
+                </section>
+                <section class="scores-wrap">
+                    <h3>审美评分拆解</h3>
+                    <div class="scores">
+                        
+        <div class="score">
+            <div class="score-label">Concept</div>
+            <div class="bar"><span style="width:93%"></span></div>
+            <div class="score-num">93</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Typography</div>
+            <div class="bar"><span style="width:79%"></span></div>
+            <div class="score-num">79</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Composition</div>
+            <div class="bar"><span style="width:88%"></span></div>
+            <div class="score-num">88</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">System</div>
+            <div class="bar"><span style="width:82%"></span></div>
+            <div class="score-num">82</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Originality</div>
+            <div class="bar"><span style="width:91%"></span></div>
+            <div class="score-num">91</div>
+        </div>
+        
+                    </div>
+                </section>
+            </div>
+            <div class="takeaway-grid">
+                <section>
+                    <h3>最值得学习</h3>
+                    <ol><li>色彩不需要和主题形成直白对应</li><li>文本可以成为画面节奏的一部分</li><li>私人经验越具体，视觉越可能产生普遍共鸣</li></ol>
+                </section>
+                <section class="avoid">
+                    <h3>不建议照搬</h3>
+                    <p>不要把高饱和植物、眼睛、怪诞角色直接理解成“魔幻现实主义风格包”；核心仍是经验与叙事。</p>
+                </section>
+            </div>
+            <div class="project-footer">
+                <span class="rating-chip">审美评级 A</span>
+                <a href="https://www.itsnicethat.com/articles/holly-thomas-illustration-project-260826" target="_blank" rel="noopener noreferrer">原项目入口 ↗</a>
+            </div>
+        </div>
+    </article>
+    
+    <article class="project layout-a" data-category="插画 / 编辑">
+        <div class="project-visual illustration" style="--accent:#6B60FF">
+            <div class="visual-top">
+                <span class="badge">插画 / 编辑</span>
+                <span class="issue-no">09</span>
+            </div>
+            <div class="visual-word">A-</div>
+            <div class="visual-title">Moriz Oberberger — Strange Beauty of Ordinary Situations</div>
+            <div class="visual-note">它证明了成熟的趣味感并不依赖复杂技法。夸张身体、笨拙姿势和克制配色把日常场景推向轻微的不适与荒诞。</div>
+        </div>
+        <div class="project-content">
+            <div class="project-meta">Moriz Oberberger · Europe · 2026-08-27</div>
+            <h2>Moriz Oberberger — Strange Beauty of Ordinary Situations</h2>
+            <p class="summary">它证明了成熟的趣味感并不依赖复杂技法。夸张身体、笨拙姿势和克制配色把日常场景推向轻微的不适与荒诞。</p>
+            <div class="analysis-grid">
+                <section>
+                    <h3>核心视觉语法</h3>
+                    <p>变形人体、极简背景、松散笔触、低饱和配色、awkward composition；比例失真成为性格来源。</p>
+                </section>
+                <section class="scores-wrap">
+                    <h3>审美评分拆解</h3>
+                    <div class="scores">
+                        
+        <div class="score">
+            <div class="score-label">Concept</div>
+            <div class="bar"><span style="width:87%"></span></div>
+            <div class="score-num">87</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Typography</div>
+            <div class="bar"><span style="width:71%"></span></div>
+            <div class="score-num">71</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Composition</div>
+            <div class="bar"><span style="width:86%"></span></div>
+            <div class="score-num">86</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">System</div>
+            <div class="bar"><span style="width:80%"></span></div>
+            <div class="score-num">80</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Originality</div>
+            <div class="bar"><span style="width:89%"></span></div>
+            <div class="score-num">89</div>
+        </div>
+        
+                    </div>
+                </section>
+            </div>
+            <div class="takeaway-grid">
+                <section>
+                    <h3>最值得学习</h3>
+                    <ol><li>角色比例可以主动偏离写实以建立语气</li><li>幽默感来自观察，不一定来自梗</li><li>减少背景信息会放大人物动作</li></ol>
+                </section>
+                <section class="avoid">
+                    <h3>不建议照搬</h3>
+                    <p>不要把“画得歪”当个性。失衡必须具有稳定的个人规律，否则只是基本功不足。</p>
+                </section>
+            </div>
+            <div class="project-footer">
+                <span class="rating-chip">审美评级 A-</span>
+                <a href="https://www.itsnicethat.com/articles/moriz-oberberger-illustration-art-discover-270826" target="_blank" rel="noopener noreferrer">原项目入口 ↗</a>
+            </div>
+        </div>
+    </article>
+    
+    <article class="project layout-b" data-category="出版 / 摄影 / 插画">
+        <div class="project-visual editorial" style="--accent:#9E6A2E">
+            <div class="visual-top">
+                <span class="badge">出版 / 摄影 / 插画</span>
+                <span class="issue-no">10</span>
+            </div>
+            <div class="visual-word">A-</div>
+            <div class="visual-title">Guzzle — Issue Three</div>
+            <div class="visual-note">一本以食物为入口的杂志，却把第三期主题延展到“家”的短暂与流动。它展示了编辑设计的重要能力：内容跨度很大，但通过主题与美术指导保持整体性。</div>
+        </div>
+        <div class="project-content">
+            <div class="project-meta">Jane Gleeson + commissioned contributors · Ireland · 2026-08-26</div>
+            <h2>Guzzle — Issue Three</h2>
+            <p class="summary">一本以食物为入口的杂志，却把第三期主题延展到“家”的短暂与流动。它展示了编辑设计的重要能力：内容跨度很大，但通过主题与美术指导保持整体性。</p>
+            <div class="analysis-grid">
+                <section>
+                    <h3>核心视觉语法</h3>
+                    <p>多作者图像、委托封面绘画、摄影/插画混排、纸本阅读节奏；统一来自编辑逻辑而不是模板。</p>
+                </section>
+                <section class="scores-wrap">
+                    <h3>审美评分拆解</h3>
+                    <div class="scores">
+                        
+        <div class="score">
+            <div class="score-label">Concept</div>
+            <div class="bar"><span style="width:88%"></span></div>
+            <div class="score-num">88</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Typography</div>
+            <div class="bar"><span style="width:84%"></span></div>
+            <div class="score-num">84</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Composition</div>
+            <div class="bar"><span style="width:87%"></span></div>
+            <div class="score-num">87</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">System</div>
+            <div class="bar"><span style="width:90%"></span></div>
+            <div class="score-num">90</div>
+        </div>
+        
+
+        <div class="score">
+            <div class="score-label">Originality</div>
+            <div class="bar"><span style="width:83%"></span></div>
+            <div class="score-num">83</div>
+        </div>
+        
+                    </div>
+                </section>
+            </div>
+            <div class="takeaway-grid">
+                <section>
+                    <h3>最值得学习</h3>
+                    <ol><li>杂志系统应允许多种视觉声音共存</li><li>主题比固定模板更能维持一致性</li><li>封面要承担整期语气，而不仅是做一张漂亮图</li></ol>
+                </section>
+                <section class="avoid">
+                    <h3>不建议照搬</h3>
+                    <p>不要追求“每跨页都像海报”。出版物首先是一段阅读过程，连续节奏比单页冲击更重要。</p>
+                </section>
+            </div>
+            <div class="project-footer">
+                <span class="rating-chip">审美评级 A-</span>
+                <a href="https://www.itsnicethat.com/articles/guzzle-issue-three-publication-project-270826" target="_blank" rel="noopener noreferrer">原项目入口 ↗</a>
+            </div>
+        </div>
+    </article>
+    
+        </div>
+    </section>
+
+    <section id="threshold">
+        <div class="section-head">
+            <h2>本期审美门槛</h2>
+            <p>喜欢是一种反应，值得学习是一种判断。这份周报的筛选标准，服务的是后者。</p>
+        </div>
+        <div class="method">
+            <article class="method-card">
+                <h3>什么样的项目会入选？</h3>
+                <ul>
+                    <li>构图、层级、尺度和留白存在明确控制；</li>
+                    <li>字体、图像、色彩或动效承担概念，而不是装饰；</li>
+                    <li>视觉系统能够跨多个触点保持一致；</li>
+                    <li>形式与地方、人物、叙事或文化语境存在内在关系；</li>
+                    <li>去掉流行滤镜以后，底层结构依然成立；</li>
+                    <li>有作者判断，而不是热点风格的堆积。</li>
+                </ul>
+            </article>
+            <article class="method-card">
+                <h3>如何理解评级？</h3>
+                <p><strong>A+</strong>：方法论与完成度都值得反复研究。<br>
+                <strong>A</strong>：成熟且具有长期学习价值。<br>
+                <strong>A-</strong>：很值得看，但部分语言依赖特定语境。<br>
+                <strong>B+</strong>：完成度不错，同时存在需要保持批判的边界问题。</p>
+                <p>新增的评分拆解不是绝对分数，而是帮助你更具体地理解：一个项目为什么“系统很强”，但“原创性不一定最高”；或者“概念很出色”，却不等于“所有视觉细节都成立”。</p>
+            </article>
+        </div>
+    </section>
+
+    <footer class="footer">
+        Weekly Aesthetic Review · 2026.08.30 · 单文件 HTML · 手机 / 桌面 / 打印 PDF 适配。<br>
+        本文件使用已整理好的本期项目内容进行重设计，目标是提升移动端的封面感、信息节奏与视觉完成度。
+    </footer>
+</div>
+
+<div class="tools">
+    <button class="tool-btn" type="button" onclick="window.print()">打印 / 保存 PDF</button>
+</div>
+
+<script>
+const buttons = document.querySelectorAll('.filter');
+const cards = document.querySelectorAll('.project');
+
+buttons.forEach(btn => {{
+  btn.addEventListener('click', () => {{
+    buttons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    cards.forEach(card => {{
+      const cat = card.dataset.category;
+      const show = filter === 'all' || cat === filter;
+      card.classList.toggle('hidden', !show);
+    }});
+  }});
+}});
+</script>
+</body>
+</html>
