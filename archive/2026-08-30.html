@@ -628,6 +628,170 @@ a { color:inherit; }
         padding:9px 12px;
     }
 }
+
+/* Project imagery */
+.project-visual.has-media {
+    min-height:auto;
+    justify-content:flex-start;
+    gap:14px;
+}
+.project-visual.has-media::before,
+.project-visual.has-media::after {
+    display:none;
+}
+.project-media {
+    position:relative;
+    display:block;
+    aspect-ratio:16 / 10;
+    margin:-20px -20px 6px;
+    overflow:hidden;
+    border-radius:26px 26px 14px 14px;
+    background:#ddd8cc;
+    isolation:isolate;
+}
+.project-media::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(180deg,transparent 58%,rgba(0,0,0,.56));
+    z-index:1;
+    pointer-events:none;
+}
+.project-media img {
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    transform:scale(1.01);
+    transition:transform 1s cubic-bezier(.2,.7,.2,1), filter .6s ease;
+}
+.media-source,
+.media-cta {
+    position:absolute;
+    bottom:14px;
+    z-index:2;
+    color:#fff;
+    font-size:11px;
+    letter-spacing:.04em;
+    text-shadow:0 1px 10px rgba(0,0,0,.45);
+}
+.media-source {
+    left:16px;
+    opacity:.82;
+}
+.media-cta {
+    right:16px;
+    padding:7px 10px;
+    border:1px solid rgba(255,255,255,.58);
+    border-radius:999px;
+    background:rgba(0,0,0,.22);
+    backdrop-filter:blur(8px);
+}
+.project-visual.has-media .visual-word {
+    font-size:clamp(58px,7vw,108px);
+    line-height:.78;
+    margin-top:4px;
+}
+.project-visual.has-media .visual-title,
+.project-visual.has-media .visual-note {
+    max-width:100%;
+}
+
+/* Motion system */
+.hero > section {
+    animation:hero-rise .9s cubic-bezier(.2,.7,.2,1) both;
+}
+.cover-panel {
+    animation:hero-rise 1s .12s cubic-bezier(.2,.7,.2,1) both;
+}
+.cover-panel::after {
+    animation:cover-drift 8s ease-in-out infinite alternate;
+}
+.nav a,
+.nav button.filter,
+.signal-card,
+.project,
+.method-card,
+.tool-btn {
+    transition:transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s ease, background-color .3s ease, color .3s ease;
+}
+.js .reveal {
+    opacity:0;
+    transform:translateY(30px);
+}
+.js .reveal.is-visible {
+    opacity:1;
+    transform:translateY(0);
+    transition:opacity .8s ease, transform .9s cubic-bezier(.2,.7,.2,1);
+}
+.score .bar span {
+    transform:scaleX(0);
+    transform-origin:left center;
+}
+.project.is-visible .score .bar span {
+    transform:scaleX(1);
+    transition:transform 1s .2s cubic-bezier(.2,.7,.2,1);
+}
+@media (hover:hover) {
+    .project-media:hover img {
+        transform:scale(1.055);
+        filter:saturate(1.06);
+    }
+    .js .project.reveal.is-visible:hover {
+        transform:translateY(-5px);
+    }
+    .js .signal-card.reveal.is-visible:hover,
+    .js .method-card.reveal.is-visible:hover {
+        transform:translateY(-4px);
+        box-shadow:0 18px 48px rgba(17,17,17,.1);
+    }
+    .nav a:hover,
+    .nav button.filter:hover,
+    .tool-btn:hover {
+        transform:translateY(-2px);
+    }
+}
+@keyframes hero-rise {
+    from { opacity:0; transform:translateY(28px); }
+    to { opacity:1; transform:translateY(0); }
+}
+@keyframes cover-drift {
+    from { transform:translate3d(0,0,0) rotate(-1deg); }
+    to { transform:translate3d(-12px,-8px,0) rotate(1deg); }
+}
+@media (max-width:720px) {
+    .project-visual.has-media {
+        gap:12px;
+    }
+    .project-media {
+        margin:-16px -16px 4px;
+        border-radius:22px 22px 12px 12px;
+        aspect-ratio:4 / 3;
+    }
+    .media-source {
+        display:none;
+    }
+    .media-cta {
+        bottom:10px;
+        right:10px;
+    }
+}
+@media (prefers-reduced-motion:reduce) {
+    html { scroll-behavior:auto; }
+    *, *::before, *::after {
+        animation-duration:.01ms !important;
+        animation-iteration-count:1 !important;
+        transition-duration:.01ms !important;
+    }
+    .js .reveal {
+        opacity:1;
+        transform:none;
+    }
+    .score .bar span {
+        transform:scaleX(1);
+    }
+}
+
 @media print {
     body {
         background:#fff;
@@ -745,7 +909,12 @@ a { color:inherit; }
         <div class="projects" id="projectList">
             
     <article class="project layout-a" data-category="网站 / 数字体验">
-        <div class="project-visual digital" style="--accent:#3D6BFF">
+        <div class="project-visual digital has-media" style="--accent:#3D6BFF">
+            <a class="project-media" href="https://www.awwwards.com/sites/ai-in-design-report-2026" target="_blank" rel="noopener noreferrer" aria-label="打开原项目：AI in Design Report 2026 数字体验项目预览">
+                <img src="../assets/2026-08-30/01-ai-report.png" alt="AI in Design Report 2026 数字体验项目预览" loading="eager" decoding="async" fetchpriority="high">
+                <span class="media-source">预览来源 · Awwwards</span>
+                <span class="media-cta">查看原项目 ↗</span>
+            </a>
             <div class="visual-top">
                 <span class="badge">网站 / 数字体验</span>
                 <span class="issue-no">01</span>
@@ -822,7 +991,12 @@ a { color:inherit; }
     </article>
     
     <article class="project layout-b" data-category="品牌 / 酒店">
-        <div class="project-visual brand" style="--accent:#A86D3D">
+        <div class="project-visual brand has-media" style="--accent:#A86D3D">
+            <a class="project-media" href="https://the-brandidentity.com/project/crown-creative-positions-the-kithmore-as-the-heartbeat-of-st-andrews" target="_blank" rel="noopener noreferrer" aria-label="打开原项目：The Kithmore 品牌视觉项目预览">
+                <img src="../assets/2026-08-30/02-kithmore.jpg" alt="The Kithmore 品牌视觉项目预览" loading="lazy" decoding="async">
+                <span class="media-source">预览来源 · The Brand Identity</span>
+                <span class="media-cta">查看原项目 ↗</span>
+            </a>
             <div class="visual-top">
                 <span class="badge">品牌 / 酒店</span>
                 <span class="issue-no">02</span>
@@ -899,7 +1073,12 @@ a { color:inherit; }
     </article>
     
     <article class="project layout-a" data-category="海报 / 字体 / 品牌">
-        <div class="project-visual type" style="--accent:#E14B5A">
+        <div class="project-visual type has-media" style="--accent:#E14B5A">
+            <a class="project-media" href="https://www.itsnicethat.com/articles/studio-thonik-phion-symphony-orchestra-graphic-design-discover-260826" target="_blank" rel="noopener noreferrer" aria-label="打开原项目：Phion Symphony Orchestra 字体与品牌项目预览">
+                <img src="../assets/2026-08-30/03-phion.jpg" alt="Phion Symphony Orchestra 字体与品牌项目预览" loading="lazy" decoding="async">
+                <span class="media-source">预览来源 · It's Nice That</span>
+                <span class="media-cta">查看原项目 ↗</span>
+            </a>
             <div class="visual-top">
                 <span class="badge">海报 / 字体 / 品牌</span>
                 <span class="issue-no">03</span>
@@ -976,7 +1155,12 @@ a { color:inherit; }
     </article>
     
     <article class="project layout-b" data-category="摄影 / 档案">
-        <div class="project-visual photo" style="--accent:#6F5BFF">
+        <div class="project-visual photo has-media" style="--accent:#6F5BFF">
+            <a class="project-media" href="https://www.itsnicethat.com/features/the-warehouse-project-20th-anniversary-photography-spotlight-260826" target="_blank" rel="noopener noreferrer" aria-label="打开原项目：The Warehouse Project 摄影档案预览">
+                <img src="../assets/2026-08-30/04-warehouse.jpg" alt="The Warehouse Project 摄影档案预览" loading="lazy" decoding="async">
+                <span class="media-source">预览来源 · It's Nice That</span>
+                <span class="media-cta">查看原项目 ↗</span>
+            </a>
             <div class="visual-top">
                 <span class="badge">摄影 / 档案</span>
                 <span class="issue-no">04</span>
@@ -1053,7 +1237,12 @@ a { color:inherit; }
     </article>
     
     <article class="project layout-a" data-category="品牌 / AI / 数字产品">
-        <div class="project-visual ai-brand" style="--accent:#2C9A68">
+        <div class="project-visual ai-brand has-media" style="--accent:#2C9A68">
+            <a class="project-media" href="https://www.creativeboom.com/inspiration/this-rebrand-of-voice-journaling-app-untold-shows-what-happens-when-ai-branding-doesnt-look-like-ai/" target="_blank" rel="noopener noreferrer" aria-label="打开原项目：Untold Rebrand 品牌插画项目预览">
+                <img src="../assets/2026-08-30/05-untold.webp" alt="Untold Rebrand 品牌插画项目预览" loading="lazy" decoding="async">
+                <span class="media-source">预览来源 · Creative Boom</span>
+                <span class="media-cta">查看原项目 ↗</span>
+            </a>
             <div class="visual-top">
                 <span class="badge">品牌 / AI / 数字产品</span>
                 <span class="issue-no">05</span>
@@ -1130,7 +1319,12 @@ a { color:inherit; }
     </article>
     
     <article class="project layout-b" data-category="公共空间 / 品牌">
-        <div class="project-visual public" style="--accent:#C9508C">
+        <div class="project-visual public has-media" style="--accent:#C9508C">
+            <a class="project-media" href="https://www.creativeboom.com/inspiration/the-worlds-press-descended-on-ashton-in-makerfield-and-missed-the-real-story-studiodbd-didnt/" target="_blank" rel="noopener noreferrer" aria-label="打开原项目：Ashton-in-Makerfield 公共空间品牌项目预览">
+                <img src="../assets/2026-08-30/06-ashton.webp" alt="Ashton-in-Makerfield 公共空间品牌项目预览" loading="lazy" decoding="async">
+                <span class="media-source">预览来源 · Creative Boom</span>
+                <span class="media-cta">查看原项目 ↗</span>
+            </a>
             <div class="visual-top">
                 <span class="badge">公共空间 / 品牌</span>
                 <span class="issue-no">06</span>
@@ -1207,7 +1401,12 @@ a { color:inherit; }
     </article>
     
     <article class="project layout-a" data-category="电影 / 影像 / 品牌">
-        <div class="project-visual film" style="--accent:#3A7D7A">
+        <div class="project-visual film has-media" style="--accent:#3A7D7A">
+            <a class="project-media" href="https://www.creativeboom.com/inspiration/alfie-whiteman-swaps-goal-for-the-lens-in-tottenhams-love-letter-to-its-fans/" target="_blank" rel="noopener noreferrer" aria-label="打开原项目：Tottenham Til I Die 影像项目预览">
+                <img src="../assets/2026-08-30/07-tottenham.webp" alt="Tottenham Til I Die 影像项目预览" loading="lazy" decoding="async">
+                <span class="media-source">预览来源 · Creative Boom</span>
+                <span class="media-cta">查看原项目 ↗</span>
+            </a>
             <div class="visual-top">
                 <span class="badge">电影 / 影像 / 品牌</span>
                 <span class="issue-no">07</span>
@@ -1284,7 +1483,12 @@ a { color:inherit; }
     </article>
     
     <article class="project layout-b" data-category="插画 / 漫画 / 叙事">
-        <div class="project-visual illustration" style="--accent:#D75A39">
+        <div class="project-visual illustration has-media" style="--accent:#D75A39">
+            <a class="project-media" href="https://www.itsnicethat.com/articles/holly-thomas-illustration-project-260826" target="_blank" rel="noopener noreferrer" aria-label="打开原项目：Picking up a Toad 插画项目预览">
+                <img src="../assets/2026-08-30/08-holly-thomas.jpg" alt="Picking up a Toad 插画项目预览" loading="lazy" decoding="async">
+                <span class="media-source">预览来源 · It's Nice That</span>
+                <span class="media-cta">查看原项目 ↗</span>
+            </a>
             <div class="visual-top">
                 <span class="badge">插画 / 漫画 / 叙事</span>
                 <span class="issue-no">08</span>
@@ -1361,7 +1565,12 @@ a { color:inherit; }
     </article>
     
     <article class="project layout-a" data-category="插画 / 编辑">
-        <div class="project-visual illustration" style="--accent:#6B60FF">
+        <div class="project-visual illustration has-media" style="--accent:#6B60FF">
+            <a class="project-media" href="https://www.itsnicethat.com/articles/moriz-oberberger-illustration-art-discover-270826" target="_blank" rel="noopener noreferrer" aria-label="打开原项目：Moriz Oberberger 插画项目预览">
+                <img src="../assets/2026-08-30/09-moriz.jpg" alt="Moriz Oberberger 插画项目预览" loading="lazy" decoding="async">
+                <span class="media-source">预览来源 · It's Nice That</span>
+                <span class="media-cta">查看原项目 ↗</span>
+            </a>
             <div class="visual-top">
                 <span class="badge">插画 / 编辑</span>
                 <span class="issue-no">09</span>
@@ -1438,7 +1647,12 @@ a { color:inherit; }
     </article>
     
     <article class="project layout-b" data-category="出版 / 摄影 / 插画">
-        <div class="project-visual editorial" style="--accent:#9E6A2E">
+        <div class="project-visual editorial has-media" style="--accent:#9E6A2E">
+            <a class="project-media" href="https://www.itsnicethat.com/articles/guzzle-issue-three-publication-project-270826" target="_blank" rel="noopener noreferrer" aria-label="打开原项目：Guzzle Issue Three 出版物项目预览">
+                <img src="../assets/2026-08-30/10-guzzle.jpg" alt="Guzzle Issue Three 出版物项目预览" loading="lazy" decoding="async">
+                <span class="media-source">预览来源 · It's Nice That</span>
+                <span class="media-cta">查看原项目 ↗</span>
+            </a>
             <div class="visual-top">
                 <span class="badge">出版 / 摄影 / 插画</span>
                 <span class="issue-no">10</span>
@@ -1546,7 +1760,7 @@ a { color:inherit; }
     </section>
 
     <footer class="footer">
-        Weekly Aesthetic Review · 2026.08.30 · 单文件 HTML · 手机 / 桌面 / 打印 PDF 适配。<br>
+        Weekly Aesthetic Review · 2026.08.30 · 静态 HTML + 项目预览图 · 手机 / 桌面 / 打印 PDF 适配。<br>
         本文件使用已整理好的本期项目内容进行重设计，目标是提升移动端的封面感、信息节奏与视觉完成度。
     </footer>
 </div>
@@ -1556,6 +1770,8 @@ a { color:inherit; }
 </div>
 
 <script>
+document.documentElement.classList.add('js');
+
 const buttons = document.querySelectorAll('.filter');
 const cards = document.querySelectorAll('.project');
 
@@ -1571,6 +1787,25 @@ buttons.forEach(btn => {
     });
   });
 });
+
+const revealTargets = document.querySelectorAll('.section-head, .signal-card, .project, .method-card');
+revealTargets.forEach((el, index) => {
+  el.classList.add('reveal');
+  el.style.transitionDelay = Math.min(index % 3, 2) * 70 + 'ms';
+});
+
+if ('IntersectionObserver' in window) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold:0.12, rootMargin:'0px 0px -6% 0px' });
+  revealTargets.forEach(el => revealObserver.observe(el));
+} else {
+  revealTargets.forEach(el => el.classList.add('is-visible'));
+}
 </script>
 </body>
 </html>
